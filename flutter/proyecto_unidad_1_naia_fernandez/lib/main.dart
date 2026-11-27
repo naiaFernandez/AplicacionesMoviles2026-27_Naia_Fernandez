@@ -12,6 +12,7 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
+      theme: ThemeApp.temaDefecto,
       debugShowCheckedModeBanner: false,
       initialRoute: '/',
       routes: {
@@ -30,11 +31,7 @@ class MyApp extends StatelessWidget {
         '/ejercicio13': (context) => const Enlace13(),
       },
       title: 'Pagina principal',
-      home: Scaffold(
-        appBar: AppBar(title: const Text("Pagina principal")),
-        drawer: const MenuLateral(),
-        body: const Center(child: Text("Parte principal")),
-      ),
+      home: Homescreen(),
     );
   }
 }

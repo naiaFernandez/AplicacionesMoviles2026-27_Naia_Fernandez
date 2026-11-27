@@ -94,6 +94,10 @@ flutter:
     - assets/photoHistoryRel.png
     - assets/photoIsaac.png
     - assets/verificado.png
+    - assets/imageRandom1.jpg
+    - assets/imageRandom2.jpg
+    - assets/imageRandom3.jpg
+    - assets/imageRandom4.jpg
   #   - images/a_dot_ham.jpeg
 
   # An image asset can refer to one or more resolution-specific "variants", see
